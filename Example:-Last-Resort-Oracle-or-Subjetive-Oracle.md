@@ -1,0 +1,3 @@
+Obviously providing objective and subjective facts, is very important for interaction on EVMs and fortunately there exist some tools and services to do this: Using trusted computing enviroments, as for example provided by AWS[] and techniques of a TSLnotary - oracilze.it provides this service - or using voting systems with voting tokens as for example augur or gnosis are doing it. They all have advantages and disadvantages. 
+Fortunately, there are already powerful tools for bridging this gap.
+[1] https://en.bitcoin.it/wiki/Contract#Trust_minimization:_Amazon_AWS_oracles
